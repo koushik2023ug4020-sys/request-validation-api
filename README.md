@@ -9,7 +9,8 @@ Tech Stack
 4. Jest
 5. Supertest
 6. dotenv
-Application Structure
+
+# Application Structure
 src/
 ├── middleware/
 │   ├── validateTicket.js
