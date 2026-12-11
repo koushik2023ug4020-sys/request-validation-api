@@ -11,19 +11,26 @@ Tech Stack
 6. dotenv
 
 # Application Structure
-src/
-├── middleware/
-│   ├── validateTicket.js
-│   └── errorHandler.js
-├── routes/
-│   └── ticketRoutes.js
-├── repositories/
-│   └── ticketRepository.js
-├── app.js
-└── server.js
 
-tests/
-└── ticket.test.js
+```text
+request-validation-api/
+├── src/
+│   ├── middleware/
+│   │   ├── validateTicket.js
+│   │   └── errorHandler.js
+│   ├── repositories/
+│   │   └── ticketRepository.js
+│   ├── routes/
+│   │   └── ticketRoutes.js
+│   ├── app.js
+│   └── server.js
+├── tests/
+│   └── ticket.test.js
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
 
 # API Overview
