@@ -12,25 +12,27 @@ Tech Stack
 
 # Application Structure
 
-```text
-request-validation-api/
-├── src/
-│   ├── middleware/
-│   │   ├── validateTicket.js
-│   │   └── errorHandler.js
-│   ├── repositories/
-│   │   └── ticketRepository.js
-│   ├── routes/
-│   │   └── ticketRoutes.js
-│   ├── app.js
-│   └── server.js
-├── tests/
-│   └── ticket.test.js
-├── .gitignore
-├── package.json
-├── package-lock.json
-└── README.md
-```
+## Project Structure
+
+**src/**
+- **middleware/**
+  - `validateTicket.js` – Validates incoming ticket requests.
+  - `errorHandler.js` – Handles unexpected application errors.
+- **repositories/**
+  - `ticketRepository.js` – Handles ticket data operations.
+- **routes/**
+  - `ticketRoutes.js` – Defines ticket API endpoints.
+- `app.js` – Configures the Express application.
+- `server.js` – Starts the server.
+
+**tests/**
+- `ticket.test.js` – Tests API endpoints and request validation.
+
+**Root files**
+- `.gitignore` – Specifies files excluded from Git.
+- `package.json` – Project dependencies and scripts.
+- `package-lock.json` – Locks dependency versions.
+- `README.md` – Project documentation.
 
 
 # API Overview
