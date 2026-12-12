@@ -95,7 +95,7 @@ Request Body:
   "description": "Unable to log in to the application",
   "priority": "high"
 }
-
+```
 
 Expected Response: 201 Created
 
