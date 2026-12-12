@@ -103,4 +103,30 @@ describe('Ticket API', () => {
         expect(response.body.success).toBe(false);
     });
 
+    // 7. Reject invalid priority
+    test('should reject a ticket with an invalid priority', async () => {
+        const response = await request(app)
+            .post('/api/ticket')
+            .send({
+                title: 'Invalid priority ticket',
+                description: 'Testing invalid priority',
+                priority: 'urgent'
+            });
+
+        expect(response.statusCode).toBe(400);
+        expect(response.body.success).toBe(false);
+    });
+
+    // 8. Reject malformed JSON
+    test('should reject malformed JSON', async () => {
+        const response = await request(app)
+            .post('/api/ticket')
+            .set('Content-Type', 'application/json')
+            .send('{"title":');
+
+        expect(response.statusCode).toBe(400);
+        expect(response.body.success).toBe(false);
+        expect(response.body.message).toBe('Malformed JSON request body');
+    });
+
 });
